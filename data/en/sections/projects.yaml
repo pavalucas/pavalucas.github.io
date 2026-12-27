@@ -16,9 +16,18 @@ buttons:
   filter: "professional"
 - name: Academic
   filter: "academic"
+- name: Personal
+  filter: "personal"
 
 # your projects
 projects:
+- name: Banho Livre
+  role: Creator
+  timeline: "2026"
+  url: https://pavalucas.github.io/banho-livre/
+  summary: Interactive map of beach water quality (balneabilidade) for Rio de Janeiro's beaches, built with public INEA data, with Portuguese and English versions.
+  tags: ["personal", "maps", "open-data"]
+
 - name: aiXplain SDK
   role: Co-creator
   timeline: "2024"
