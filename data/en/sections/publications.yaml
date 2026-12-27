@@ -12,71 +12,118 @@ section:
 buttons:
 - name: All
   filter: "all"
-- name: "Machine Learning"
+- name: Natural Language Processing
+  filter: "nlp"
+- name: Machine Learning
   filter: "machinelearning"
-- name: "Image Processing"
-  filter: "image-processing"
-- name: Security
-  filter: "security"
 
 # your publications
 publications:
-- title: An Example Paper on Machine Learning
+- title: "aiXplain SDK: A High-Level and Standardized Toolkit for AI Assets"
   publishedIn:
-    name: 2020 IEEE Region Symposium (TENSYMP)
-    date: 7 June 2020
-    url: https://example.com
+    name: International Natural Language Generation Conference (INLG 2024)
+    date: September 2024
+    url: https://aclanthology.org/2024.inlg-main.37/
   authors:
-  - name: Dr. Madman
-    url: https://example.com
-  - name: Dr. Lessmad
-    url: https://example.com
-  - name: Dr. Moremad
-    url: https://example.com
-  - name: Dr. Goodman
-    url: https://example.com
+  - name: Shreyas Sharma
+  - name: Lucas Pavanelli
+  - name: Thiago Castro Ferreira
+  - name: Mohamed Al-Badrashiny
+  - name: Hassan Sawaf
   paper:
-    summary: Voluptate in id id voluptate laboris. Minim mollit aliquip sit aliqua ut exercitation voluptate eiusmod consequat pariatur sunt enim veniam. Velit esse tempor laboris anim tempor officia. Magna non labore duis do esse sit do ipsum culpa. Officia consequat id non duis culpa dolor. Excepteur magna non nostrud cupidatat aute aliqua aliquip.
-    url: https://example.com
-  categories: ["machinelearning","image-processing"]
-  tags: ["Machine Learning", "Autonomous Driving", "Computer Vision"]
+    summary: An open-source Python toolkit that standardizes access to AI assets (datasets, models, and metrics) from academic and commercial sources, covering data onboarding, fine-tuning, benchmarking, and evaluation.
+    url: https://aclanthology.org/2024.inlg-main.37/
+  categories: ["nlp","machinelearning"]
+  tags: ["NLP", "LLMs", "SDK"]
 
-- title: An Sample Paper on Image Processing
+- title: "MTLens: Debugging Machine Translation Systems Based on Their Output"
   publishedIn:
-    name: 2020 IEEE Region Symposium (TENSYMP)
-    date: 7 June 2020
-    url: https://example.com
+    name: Language Resources and Evaluation Conference (LREC 2022)
+    date: June 2022
+    url: https://aclanthology.org/2022.lrec-1.448/
   authors:
-  - name: Dr. Madman
-    url: https://example.com
-  - name: Dr. Lessmad
-    url: https://example.com
-  - name: Dr. Moremad
-    url: https://example.com
-  - name: Dr. Goodman
-    url: https://example.com
+  - name: Shreyas Sharma
+  - name: Kareem Darwish
+  - name: Lucas Aguiar Pavanelli
+  - name: Thiago Castro Ferreira
+  - name: Mohamed Al-Badrashiny
+  - name: Kamer Ali Yuksel
+  - name: Hassan Sawaf
   paper:
-    summary: Ullamco magna minim cupidatat Lorem ea ex aliqua fugiat et. Dolor quis cillum ea duis irure et commodo aliquip consectetur ullamco labore ut anim nisi. Commodo reprehenderit est consectetur tempor adipisicing occaecat exercitation amet do aliquip dolor do irure. Labore officia ut magna pariatur reprehenderit et ex sit sunt. Magna proident ullamco adipisicing sit.
-    url: https://example.com
-  categories: ["image-processing"]
-  tags: ["Image Processing", "Computer Vision"]
+    summary: A benchmarking and debugging interface for machine translation systems, with dynamic filters to isolate problem sentences by topic, genre, provider, and sentence length.
+    url: https://aclanthology.org/2022.lrec-1.448/
+  categories: ["nlp"]
+  tags: ["Machine Translation", "Evaluation"]
 
-- title: An Example Paper on Security
+- title: "aiXplain at Arabic Hate Speech 2022: An Ensemble Based Approach to Detecting Offensive Tweets"
   publishedIn:
-    name: 2020 IEEE Region Symposium (TENSYMP)
-    date: 7 June 2020
-    url: https://example.com
+    name: OSACT Workshop at LREC 2022
+    date: June 2022
+    url: https://aclanthology.org/2022.osact-1.28/
   authors:
-  - name: Dr. Madman
-    url: https://example.com
-  - name: Dr. Lessmad
-    url: https://example.com
-  - name: Dr. Moremad
-    url: https://example.com
-  - name: Dr. Goodman
-    url: https://example.com
+  - name: Salaheddin Alzubi
+  - name: Thiago Castro Ferreira
+  - name: Lucas Pavanelli
+  - name: Mohamed Al-Badrashiny
   paper:
-    summary: Dolor ad cupidatat pariatur nulla ipsum ex ullamco nisi anim ullamco. Dolore elit esse in exercitation minim aliqua. Amet velit incididunt magna laboris. Proident reprehenderit deserunt ad officia duis dolor. Tempor nostrud ullamco ullamco sint deserunt cupidatat irure minim consectetur nulla adipisicing sunt.
-    url: https://example.com
-  categories: ["security"]
-  tags: ["Machine Learning", "Autonomous Driving", "Machine Vision"]
+    summary: An ensemble-based approach to detecting offensive tweets in Arabic, combining transformer classifiers with preprocessing and data augmentation techniques.
+    url: https://aclanthology.org/2022.osact-1.28/
+  categories: ["nlp"]
+  tags: ["Hate Speech Detection", "Arabic NLP"]
+
+- title: "PUCRJ-PUCPR-UFMG at eHealth-KD Challenge 2021: A Multilingual BERT-based System for Joint Entity Recognition and Relation Extraction"
+  publishedIn:
+    name: Iberian Languages Evaluation Forum (IberLEF 2021)
+    date: September 2021
+    url: https://ceur-ws.org/Vol-2943/ehealth_paper3.pdf
+  authors:
+  - name: Lucas Pavanelli
+  - name: Elisa Terumi Rubel Schneider
+  - name: Yohan Bonescki Gumiel
+  - name: Thiago Castro Ferreira
+  - name: Lucas Ferro Antunes de Oliveira
+  - name: Joao Vitor Andrioli de Souza
+  - name: Giovanni Pazini Meneghel Paiva
+  - name: Lucas Emanuel Silva e Oliveira
+  - name: Claudia Maria Cabral Moro
+  - name: Emerson Cabrera Paraiso
+  paper:
+    summary: A multilingual BERT-based system for joint entity recognition and relation extraction; it ranked first in entity recognition and second in the main task of the eHealth-KD Challenge 2021.
+    url: https://ceur-ws.org/Vol-2943/ehealth_paper3.pdf
+  categories: ["nlp","machinelearning"]
+  tags: ["Information Extraction", "BERT", "Health NLP"]
+
+- title: "LSHSIM: A Locality Sensitive Hashing based method for multiple-point geostatistics"
+  publishedIn:
+    name: Computers & Geosciences (journal)
+    date: 2017
+    url: https://doi.org/10.1016/j.cageo.2017.06.013
+  authors:
+  - name: Pedro Moura
+  - name: Eduardo Sany Laber
+  - name: Helio Lopes
+  - name: Daniel Mesejo-Leon
+  - name: Lucas Pavanelli
+  - name: Joao Jardim
+  - name: Francisco Thiesen
+  - name: Gabriel Pujol
+  paper:
+    summary: A multiple-point geostatistics method combining locality sensitive hashing and run-length encoding to speed up reservoir simulation while producing good quality realizations.
+    url: https://doi.org/10.1016/j.cageo.2017.06.013
+  categories: ["machinelearning"]
+  tags: ["Geostatistics", "Algorithms"]
+
+- title: "On Compression Techniques for Computing Convolutions"
+  publishedIn:
+    name: Data Compression Conference (DCC 2016)
+    date: March 2016
+    url: https://doi.org/10.1109/DCC.2016.82
+  authors:
+  - name: Eduardo Sany Laber
+  - name: Pedro Moura
+  - name: Lucas Pavanelli
+  paper:
+    summary: An investigation of run-length encoding and Lempel-Ziv based methods for efficiently computing convolutions; the fastest method outperforms an optimized FFT implementation for small patterns.
+    url: https://doi.org/10.1109/DCC.2016.82
+  categories: ["machinelearning"]
+  tags: ["Algorithms", "Data Compression"]
