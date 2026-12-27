@@ -32,6 +32,10 @@ socialLinks:
   icon: "fab fa-github"
   url: "https://www.github.com/pavalucas"
 
+- name: Google Scholar
+  icon: "fas fa-graduation-cap"
+  url: "https://scholar.google.com.br/citations?user=RksOgI0AAAAJ&hl=en"
+
 - name: LinkedIn
   icon: "fab fa-linkedin"
   url: "https://www.linkedin.com/in/pavalucas"

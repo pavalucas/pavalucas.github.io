@@ -16,6 +16,8 @@ buttons:
   filter: "nlp"
 - name: Machine Learning
   filter: "machinelearning"
+- name: Patents
+  filter: "patents"
 
 # your publications
 publications:
@@ -35,6 +37,23 @@ publications:
     url: https://aclanthology.org/2024.inlg-main.37/
   categories: ["nlp","machinelearning"]
   tags: ["NLP", "LLMs", "SDK"]
+
+- title: "Bete: A Brazilian Portuguese Dataset for Named Entity Recognition and Relation Extraction in the Diabetes Healthcare Domain"
+  publishedIn:
+    name: Brazilian Conference on Intelligent Systems (BRACIS 2023)
+    date: September 2023
+    url: https://sol.sbc.org.br/index.php/bracis/article/view/28419
+  authors:
+  - name: Lucas Pavanelli
+  - name: Yohan Bonescki Gumiel
+  - name: Thiago Ferreira
+  - name: Adriana Pagano
+  - name: Eduardo Laber
+  paper:
+    summary: A Brazilian Portuguese dataset annotated for named entity recognition and relation extraction in the healthcare domain, built from health professionals' answers in online diabetes forums; data, models, and results are publicly available.
+    url: https://sol.sbc.org.br/index.php/bracis/article/view/28419
+  categories: ["nlp","machinelearning"]
+  tags: ["Datasets", "Health NLP"]
 
 - title: "MTLens: Debugging Machine Translation Systems Based on Their Output"
   publishedIn:
@@ -94,6 +113,22 @@ publications:
   categories: ["nlp","machinelearning"]
   tags: ["Information Extraction", "BERT", "Health NLP"]
 
+- title: "A New State-of-the-Art Transformers-Based Load Forecaster on the Smart Grid Domain"
+  publishedIn:
+    name: arXiv preprint (cs.LG)
+    date: August 2021
+    url: https://arxiv.org/abs/2108.02628
+  authors:
+  - name: Andre Luiz Farias Novaes
+  - name: Rui Alexandre de Matos Araujo
+  - name: Jose Figueiredo
+  - name: Lucas Aguiar Pavanelli
+  paper:
+    summary: A transformer-based algorithm for meter-level load forecasting on smart grids, surpassing the former state-of-the-art LSTM and the traditional RNN benchmark by at least 13% in MAPE.
+    url: https://arxiv.org/abs/2108.02628
+  categories: ["machinelearning"]
+  tags: ["Time Series", "Transformers"]
+
 - title: "LSHSIM: A Locality Sensitive Hashing based method for multiple-point geostatistics"
   publishedIn:
     name: Computers & Geosciences (journal)
@@ -128,3 +163,37 @@ publications:
     url: https://doi.org/10.1109/DCC.2016.82
   categories: ["machinelearning"]
   tags: ["Algorithms", "Data Compression"]
+
+- title: "System and Method for Facilitating Performing of Tasks Optimally Using Software Applications"
+  publishedIn:
+    name: United States Patent 12,041,148 B2 (USPTO)
+    date: July 2024
+    url: https://patents.google.com/patent/US12041148B2/en
+  authors:
+  - name: Thiago Castro Ferreira
+  - name: Lucas Aguiar Pavanelli
+  - name: Mohamed Elbadrashiny
+  - name: Kamer Ali Yuksel
+  - name: Hassan Sawaf
+  paper:
+    summary: Issued US patent covering techniques for identifying one or more software applications to perform tasks optimally.
+    url: https://patents.google.com/patent/US12041148B2/en
+  categories: ["patents"]
+  tags: ["Patent", "Issued"]
+
+- title: "Using Machine Learning to Identify One or More Software Applications to Perform a Particular Task"
+  publishedIn:
+    name: United States Patent Application 18/736,078 (USPTO)
+    date: June 2024
+    url: https://patents.google.com/patent/US20240323264A1/en
+  authors:
+  - name: Thiago Castro Ferreira
+  - name: Lucas Aguiar Pavanelli
+  - name: Mohamed Elbadrashiny
+  - name: Kamer Ali Yuksel
+  - name: Hassan Sawaf
+  paper:
+    summary: Published US patent application covering machine learning techniques for identifying software applications to perform a particular task.
+    url: https://patents.google.com/patent/US20240323264A1/en
+  categories: ["patents"]
+  tags: ["Patent", "Application"]
