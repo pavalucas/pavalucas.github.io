@@ -87,6 +87,7 @@ publications:
   - name: Lucas Emanuel Silva e Oliveira
   - name: Claudia Maria Cabral Moro
   - name: Emerson Cabrera Paraiso
+  - name: Adriana Pagano
   paper:
     summary: A multilingual BERT-based system for joint entity recognition and relation extraction; it ranked first in entity recognition and second in the main task of the eHealth-KD Challenge 2021.
     url: https://ceur-ws.org/Vol-2943/ehealth_paper3.pdf

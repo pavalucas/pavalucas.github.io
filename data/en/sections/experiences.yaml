@@ -64,9 +64,13 @@ experiences:
     location: Rio de Janeiro, Brazil
     overview: Jobzi is a startup that matches jobs and candidates using machine learning.
   positions:
-  - designation: Data Scientist Intern
-    start: May 2017
+  - designation: Data Scientist
+    start: Jan 2020
     end: Jun 2021
     responsibilities:
-    - Improved the job search platform's performance with a Solr-based algorithm, reducing search time by 50% and increasing result relevance by 30% for 40K+ monthly active users.
     - Built an ML-driven resume parser (HMM, gradient boosting) that reduced recruiter manual screening time by 35%, achieving 85% extraction accuracy across 40K+ resumes.
+  - designation: "Data Scientist | Software Engineer Intern"
+    start: May 2017
+    end: Apr 2019
+    responsibilities:
+    - Improved the job search platform's performance with a Solr-based algorithm, reducing search time by 50% and increasing result relevance by 30% for 40K+ monthly active users.
