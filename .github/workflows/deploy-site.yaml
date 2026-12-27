@@ -19,8 +19,8 @@ jobs:
         hugo-version: '0.151.0'
         extended: true
 
-    - name: Update Hugo Modules
-      run: hugo mod tidy
+    # "hugo mod tidy" is intentionally not run: the theme module version is
+    # pinned in go.mod/go.sum, which are committed and build-verified.
 
     - name: Setup Node
       uses: actions/setup-node@v3
