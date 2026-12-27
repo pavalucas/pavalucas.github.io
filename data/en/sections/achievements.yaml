@@ -10,15 +10,13 @@ section:
 
 # Your achievements achievements
 achievements:
-- title: Best Presenter
-  image: /images/sections/achievements/presenter.jpg
-  summary: Best presenter in the 2020 XYZ conference.
-- title: Champion
-  image: /images/sections/achievements/sport.jpg
-  summary: Champion in cycling inter-city cycling championship 2020.
-- title: Graduation
-  image: /images/sections/achievements/graduation-cap.jpg
-  summary: Received Bachelor of Science (B.Sc.) in Computer Science and Engineer from XYZ University.
-- title: Award Winner
-  image: /images/sections/achievements/woman-winner.jpg
-  summary: Wined best paper award at IEE Conference 2020.
+- title: "US Patent: Issued"
+  summary: "System and Method for Facilitating Performing of Tasks Optimally Using Software Applications (US 12041148 B2, issued July 2024)."
+  url: "https://patents.google.com/patent/US12041148B2/en"
+- title: "US Patent: Filed"
+  summary: "Using Machine Learning to Identify One or More Software Applications to Perform a Particular Task (US 20240323264 A1, filed October 2024)."
+  url: "https://patents.google.com/patent/US20240323264A1/en"
+- title: "ACM ICPC"
+  summary: "Team member (2015 to 2019) and coach (2022 to 2024) at the ACM International Collegiate Programming Contest."
+- title: "Brazilian Olympiad in Informatics"
+  summary: "Finalist in the 2015 Brazilian Olympiad in Informatics (undergraduate level)."
