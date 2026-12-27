@@ -10,81 +10,29 @@ section:
   # hideTitle: true
 
 degrees:
-- name: Ph.D in Quantum Cryptography
+- name: M.Sc. in Computer Science
   icon: fa-microscope
-  timeframe: 2016-2020
+  timeframe: 2020 - 2022
   institution:
-    name: ABC University of Technology
-    url: "#"
-  grade: #(optional)
-    scale: CGPA
-    achieved: 3.6
-    outOf: 4
+    name: Pontifical Catholic University of Rio de Janeiro
+    url: "https://www.puc-rio.br"
   publications: #(optional)
-  - title: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+  - title: An End-to-End Model for Joint Entity and Relation Extraction in Portuguese (M.Sc. dissertation)
     url: "#"
-  - title: Fusce eu augue ut odio porttitor pulvinar.
-    url: "#"
-  - title: Nullam vitae orci tincidunt purus viverra pulvinar.
-    url: "#"
-- name: B.Sc. in Computer Science & Engineering
+  extracurricularActivities: #(optional)
+  - Head Teaching Assistant for Advanced Data Structures (2019).
+  - Team member (2015 to 2019) and coach (2022 to 2024) at the ACM International Collegiate Programming Contest.
+- name: B.Sc. in Computer Engineering, Minor in Mathematics
   icon: fa-graduation-cap
-  timeframe: 2012-2016
+  timeframe: 2015 - 2019
   institution:
-    name: University of XYZ
-    url: "#"
-  grade: #(optional)
-    scale: CGPA
-    achieved: 3.5
-    outOf: 4
-  takenCourses: #(optional)
-    # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
-    showGrades: true
-    collapseAfter: 3
-    courses:
-    - name: Data Structures and Algorithm
-      achieved: 3.75
-      outOf: 4
-    - name: Network Security
-      achieved: 3.80
-      outOf: 4
-    - name: Operating System
-      achieved: 3.5
-      outOf: 4
-    - name: Artificial Intelligent
-      achieved: 3.75
-      outOf: 4
+    name: Pontifical Catholic University of Rio de Janeiro
+    url: "https://www.puc-rio.br"
   publications: #(optional)
-  - title: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-    url: "#"
-  - title: Fusce eu augue ut odio porttitor pulvinar.
-    url: "#"
+  - title: "On Compression Techniques for Computing Convolutions (DCC 2016)"
+    url: "https://doi.org/10.1109/DCC.2016.82"
+  - title: "LSHSIM: A Locality Sensitive Hashing based method for multiple-point geostatistics (Computers & Geosciences, 2017)"
+    url: "https://doi.org/10.1016/j.cageo.2017.06.013"
   extracurricularActivities: #(optional)
-  - In vitae facilisis est, eget porta sem.
-  - Vestibulum consectetur lorem justo, at laoreet lorem feugiat et.
-  - Duis sed massa feugiat, ornare justo et, aliquam est.
-  - Pellentesque ut fringilla magna.
-- name: Higher Secondary School Certificate
-  icon: fa-university
-  timeframe: 2010-2012
-  institution:
-    name: MST College of Science
-    url: "#"
-  grade: #(optional)
-    scale: GPA
-    achieved: 5
-    outOf: 5
-  extracurricularActivities: #(optional)
-  - In vitae facilisis est, eget porta sem.
-  - Vestibulum consectetur lorem justo, at laoreet lorem feugiat et.
-  - Duis sed massa feugiat, ornare justo et, aliquam est.
-  - Pellentesque ut fringilla magna.
-- name: Secondary School Certificate
-  icon: fa-school
-  timeframe: 2005-2010
-  institution:
-    name: JK School of Science
-  grade: #(optional)
-    scale: GPA
-    achieved: 4.5
-    outOf: 5
+  - Undergraduate research: a locality sensitive hashing based method for multiple-point geostatistics (GALGOS group).
+  - Finalist in the 2015 Brazilian Olympiad in Informatics (undergraduate level).
