@@ -11,54 +11,62 @@ section:
 # Your experiences
 experiences:
 - company:
-    name: Example Co.
-    url: "https://www.example.com"
-    location: Dhaka Branch
+    name: SINAI Carbon Management
+    url: "https://www.sinai.com"
+    location: San Francisco, California (Remote)
     # company overview
-    overview: Example Co. is a widely recognized company for cloud-native development. It builds tools for Kubernetes.
+    overview: SINAI is an enterprise carbon and energy management platform that helps companies measure, report, and reduce emissions.
   positions:
-  - designation: Senior Software Engineer
-    start: Nov 2019
+  - designation: Senior AI Engineer
+    start: Oct 2026
     # don't provide end date if you are currently working there. It will be replaced by "Present"
-    # end: Dec 2020
-    # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Design and develop XYZ tool for ABC task
-    - Design, develop and manage disaster recovery tool [Xtool](https://www.example.com) that backup Kubernetes volumes, databases, and cluster's resource definition.
-    - Lead backend team.
-
-  - designation: Junior Software Engineer
-    start: Nov 2017
-    end: Oct 2019
-    responsibilities:
-    - Implement and test xyz feature for abc tool.
-    - Support client for abc tool.
-    - Learn k,d,w technology for xyz.
+    - Build AI-powered features for the enterprise carbon management platform.
 
 - company:
-    name: PreExample Co.
-    url: "https://www.example.com"
-    location: Nowhere
-    overview: PreExample Co. is a gateway company to enter into Example co. So, nothing special here.
+    name: Stone
+    url: "https://www.stone.co"
+    location: Rio de Janeiro, Brazil
+    overview: Stone is a leading Brazilian financial technology and payments company.
   positions:
-  - designation: Software Engineer
-    start: March 2016
-    end: May 2017
+  - designation: Senior AI Engineer
+    start: Jul 2025
+    end: Oct 2026
     responsibilities:
-    - Write lots of example codes.
-    - Read lots of examples.
-    - See lots of example videos.
+    - Developed and deployed an AI copilot for fraud detection analysts, reducing case investigation time by 50% and generating over R$3M in annual operational savings.
+    - Deployed GenAI agents that generate structured reports from long meeting transcripts across 10+ departments, reducing manual documentation time by 70%.
+    - Delivered an AI-driven conversation curation system for a customer support bot managing 80k+ daily requests, reducing problem detection time by 50% and decreasing the escalation backlog by 30%.
 
 - company:
-    name: Intern Counting Company (ICC).
-    url: "https://www.example.com"
-    location: Intern Land
-    overview: Intern counting Company (ICC) is responsible for counting worldwide intern Engineers.
+    name: aiXplain
+    url: "https://www.aixplain.com"
+    location: Los Gatos, California (Remote)
+    overview: aiXplain is an AI marketplace providing models, datasets, and metrics through a standardized SDK and platform.
   positions:
-  - designation: Intern
-    start: Jun 2015
-    end: Jan 2016
+  - designation: AI Research Engineer
+    start: Jan 2022
+    end: Jul 2025
     responsibilities:
-    - Count lost of interns.
-    - Count more interns.
-    - Count me as an intern.
+    - Architected and implemented aiXplain's AI agents framework based on LangChain/LangGraph, enabling 10+ enterprise clients to integrate AI capabilities and reducing custom development time by 70%.
+    - Led the development of FineTune, a product used by 1K+ customers to fine-tune NLP models (LLM, MT, ASR) across HuggingFace, AWS, and Azure, reducing training setup time from weeks to hours.
+    - Built a production-ready Flyte workflow orchestrating LLM fine-tuning on a Kubernetes cluster, processing 500+ fine-tuning jobs monthly with 99% reliability.
+    - Contributed to the ACL 60-60 initiative by automating translation and evaluation of 10K+ ACL papers into 60 languages.
+    - Developed Automode, a tool that automatically selects the best MT and ASR suppliers, improving performance and reducing cost compared to individual suppliers.
+  - designation: NLP Research Intern
+    start: Jul 2021
+    end: Dec 2021
+    responsibilities:
+    - Started on the Science team as an NLP Research Intern before moving into the AI Research Engineer role.
+
+- company:
+    name: Jobzi
+    url: "https://www.jobzi.com"
+    location: Rio de Janeiro, Brazil
+    overview: Jobzi is a startup that matches jobs and candidates using machine learning.
+  positions:
+  - designation: Data Scientist Intern
+    start: May 2017
+    end: Jun 2021
+    responsibilities:
+    - Improved the job search platform's performance with a Solr-based algorithm, reducing search time by 50% and increasing result relevance by 30% for 40K+ monthly active users.
+    - Built an ML-driven resume parser (HMM, gradient boosting) that reduced recruiter manual screening time by 35%, achieving 85% extraction accuracy across 40K+ resumes.
